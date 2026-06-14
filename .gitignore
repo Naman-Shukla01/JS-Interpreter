@@ -1,0 +1,34 @@
+# Build and output directories
+build/
+bin/
+out/
+dist/
+
+# IDE files and workspace settings
+.vscode/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+CMakeSettings.json
+CMakeUserPresets.json
+
+# QuickJS build/temporary artifacts
+third_party/quickjs/build/
+third_party/quickjs/.git/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Logs and temporary files
+*.log
+.DS_Store
